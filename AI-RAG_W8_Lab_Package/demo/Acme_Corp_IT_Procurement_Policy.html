@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acme Corp — IT Procurement Policy</title>
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #2d3748;
+            line-height: 1.65;
+            margin: 0;
+            padding: 32px 16px;
+        }
+        .document-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+        .policy-header {
+            background: linear-gradient(135deg, #1a365d 0%, #2a4365 100%);
+            color: #ffffff;
+            padding: 36px 40px;
+            border-bottom: 5px solid #3182ce;
+        }
+        .policy-header .org-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+        .policy-header h1 {
+            font-size: 1.85rem;
+            margin: 0 0 20px 0;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        .meta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px 24px;
+            background-color: rgba(255, 255, 255, 0.08);
+            padding: 16px 20px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            color: #ebf8ff;
+        }
+        .meta-item strong {
+            color: #bee3f8;
+            display: inline-block;
+            margin-right: 6px;
+        }
+        .content-body {
+            padding: 36px 40px;
+        }
+        h2 {
+            font-size: 1.3rem;
+            color: #1a365d;
+            border-left: 4px solid #3182ce;
+            padding-left: 12px;
+            margin-top: 32px;
+            margin-bottom: 14px;
+        }
+        h2:first-child {
+            margin-top: 0;
+        }
+        h3 {
+            font-size: 1.05rem;
+            color: #2b6cb0;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p {
+            margin: 0 0 14px 0;
+        }
+        ul {
+            margin: 0 0 18px 0;
+            padding-left: 22px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .highlight-box {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid #3182ce;
+            border-radius: 4px;
+            padding: 16px 20px;
+            margin: 20px 0;
+            font-size: 0.96rem;
+        }
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 20px 0;
+            border-radius: 6px;
+            border: 1px solid #e2e8f0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.92rem;
+            text-align: left;
+        }
+        th {
+            background-color: #2d3748;
+            color: #ffffff;
+            padding: 12px 14px;
+            font-weight: 600;
+        }
+        td {
+            padding: 12px 14px;
+            border-top: 1px solid #e2e8f0;
+        }
+        tr:nth-child(even) {
+            background-color: #f7fafc;
+        }
+        .document-footer {
+            background-color: #f7fafc;
+            border-top: 1px solid #e2e8f0;
+            padding: 16px 40px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 0.82rem;
+            color: #718096;
+        }
+        @media (max-width: 600px) {
+            .policy-header, .content-body, .document-footer {
+                padding: 24px 20px;
+            }
+        }
+        @media print {
+            body {
+                background-color: #ffffff;
+                padding: 0;
+            }
+            .document-container {
+                box-shadow: none;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="document-container">
+        <header class="policy-header">
+            <div class="org-label">Acme Corp &bull; Information Technology Governance</div>
+            <h1>Acme Corp — IT Procurement Policy</h1>
+            <div class="meta-grid">
+                <div class="meta-item"><strong>Document ID:</strong> POL-IT-2026-ACM-004</div>
+                <div class="meta-item"><strong>Effective Date:</strong> July 1, 2026</div>
+                <div class="meta-item"><strong>Version:</strong> 1.0</div>
+                <div class="meta-item"><strong>Review Cycle:</strong> Annual</div>
+                <div class="meta-item"><strong>Owner:</strong> Chief Information Officer (CIO)</div>
+                <div class="meta-item"><strong>Approved By:</strong> Executive Compliance Committee</div>
+            </div>
+        </header>
+
+        <main class="content-body">
+            <h2>1. Purpose &amp; Scope</h2>
+            <p>This document establishes the official policies, standards, and procedural requirements for the procurement of all Information Technology (IT) assets, software, hardware, cloud-based services, and related technical consulting services across Acme Corp. The objective of this policy is to optimize IT expenditures, ensure rigorous data security and regulatory compliance, minimize technical debt, and guarantee compatibility with the existing corporate enterprise architecture.</p>
+            <p><strong>Scope:</strong> This policy applies to all departments, business units, subsidiaries, employees, and third-party contractors acting on behalf of Acme Corp. It covers any purchase, subscription, lease, or acquisition of technology assets, regardless of funding source or cost center.</p>
+
+            <h2>2. Core Procurement Principles</h2>
+            <ul>
+                <li><strong>Centralized Governance:</strong> All technology purchases must be reviewed and approved by the IT Department prior to commitments or fund transfers. "Shadow IT" (unauthorized software or hardware acquisition) is strictly prohibited.</li>
+                <li><strong>Security by Design:</strong> No software or service that handles, processes, or stores Acme Corp or customer data may be procured without undergoing an Information Security Risk Assessment.</li>
+                <li><strong>Fiscal Responsibility:</strong> Standard competitive bidding protocols must be observed to maximize return on investment (ROI) and minimize total cost of ownership (TCO).</li>
+                <li><strong>Lifecycle Management:</strong> Procurement evaluations must account for the full lifecycle of the asset, including deployment, maintenance, compliance, and decommissioning or disposal.</li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>Important Compliance Directive:</strong> Failure to adhere to the IT Procurement Policy may result in the immediate revocation of access to the unapproved software/hardware, rejection of expense reimbursement requests, and formal disciplinary review.
+            </div>
+
+            <h2>3. Procurement Thresholds &amp; Approval Workflows</h2>
+            <p>The matrix below outlines the mandatory sourcing paths and authorization levels based on the total contract value (TCV) or total transaction cost:</p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Purchase Threshold (TCV)</th>
+                            <th>Sourcing Requirements</th>
+                            <th>Required Reviewers</th>
+                            <th>Final Approver</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Under $5,000</strong></td>
+                            <td>Direct Purchase via Approved Catalog</td>
+                            <td>IT Infrastructure Team</td>
+                            <td>Department Head</td>
+                        </tr>
+                        <tr>
+                            <td><strong>$5,000 – $50,000</strong></td>
+                            <td>Minimum 2 Written Quotes</td>
+                            <td>IT Infrastructure &amp; InfoSec</td>
+                            <td>Director of IT</td>
+                        </tr>
+                        <tr>
+                            <td><strong>$50,001 – $250,000</strong></td>
+                            <td>Formal Request for Proposal (RFP)</td>
+                            <td>IT Board, InfoSec, Legal</td>
+                            <td>VP of Technology / CIO</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Over $250,000</strong></td>
+                            <td>Comprehensive RFP &amp; Board Review</td>
+                            <td>IT, InfoSec, Legal, Procurement</td>
+                            <td>Chief Financial Officer &amp; CIO</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>4. Vendor Selection &amp; Due Diligence</h2>
+            <p>Before entering into formal negotiations or executing contracts with technology vendors, the following due diligence standards must be executed:</p>
+
+            <h3>4.1 Architecture and Compatibility Assessment</h3>
+            <p>The IT Architecture Board must evaluate the proposed solution to ensure seamless integration with current core systems. Precedence must always be given to standard enterprise solutions already deployed within Acme Corp (e.g., existing SaaS suites) before introducing novel platforms.</p>
+
+            <h3>4.2 Information Security &amp; Privacy Evaluation</h3>
+            <p>Any solution involving cloud hosting (SaaS, PaaS, IaaS) or data processing must provide contemporary compliance documentation, including but not limited to:</p>
+            <ul>
+                <li>SOC 2 Type II Certification (issued within the last 12 months)</li>
+                <li>Detailed Data Processing Addendum (DPA) aligning with GDPR/CCPA regulations</li>
+                <li>Vulnerability assessment and recent third-party penetration testing summaries</li>
+                <li>Business Continuity and Disaster Recovery (BC/DR) plans</li>
+            </ul>
+
+            <h2>5. Software Lifecycles &amp; Licensing</h2>
+            <p>To prevent license non-compliance and avoid legal liabilities, all software assets must be actively tracked via the corporate IT Asset Management (ITAM) platform. Free, open-source, or freemium software intended for commercial use must follow standard IT review protocols to ensure licensing terms do not introduce intellectual property or compliance risks.</p>
+
+            <h2>6. Hardware Standardization Policy</h2>
+            <p>To reduce operational maintenance overhead, Acme Corp maintains a strict hardware catalog. Standard workstation profiles (Laptops, Desktops, Monitors, and Accessories) are refreshed every three (3) to four (4) years. Standard configurations are pre-approved for immediate fulfillment when headcount budget approvals are confirmed. Requests for custom or non-standard hardware configurations require explicit justification and authorization from the Director of IT Infrastructure.</p>
+
+            <h2>7. Policy Exceptions</h2>
+            <p>In the event of an emergency requirement (e.g., critical system failure or immediate security mitigation threat), a temporary exception may be authorized by the CIO. All emergency procurements must be documented and undergo retroactive standard compliance and legal review within fifteen (15) business days of execution.</p>
+        </main>
+
+        <footer class="document-footer">
+            <span>Acme Corp | Corporate IT Procurement Policy | Confidential</span>
+            <span>Document ID: POL-IT-2026-ACM-004</span>
+        </footer>
+    </div>
+
+</body>
+</html>
